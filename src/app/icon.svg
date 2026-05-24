@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <!-- Warm dark background -->
+  <rect width="32" height="32" rx="7" fill="#1c1a17"/>
+  <!-- Outer lens ring -->
+  <circle cx="16" cy="16" r="12.5" stroke="#b07159" stroke-width="1.5"/>
+  <!-- Clay filled lens body -->
+  <circle cx="16" cy="16" r="11" fill="#b07159"/>
+  <!-- Dark hexagonal aperture opening (pointy-top, r=7) -->
+  <polygon
+    points="16,9 22.06,12.5 22.06,19.5 16,23 9.94,19.5 9.94,12.5"
+    fill="#1c1a17"
+  />
+  <!-- Gold center reflection dot -->
+  <circle cx="16" cy="16" r="1.8" fill="#c9a86a" opacity="0.85"/>
+</svg>
